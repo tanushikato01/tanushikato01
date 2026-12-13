@@ -15,7 +15,3 @@ HTML · CSS · JavaScript · Node.js · MongoDB · Git · GitHub
 ## 🚧 What I'm working on
 - A colour palette generator built with plain JavaScript
 - More projects coming soon!
-
-## 📫 Get in touch
-- LinkedIn: 
-- Email: 
